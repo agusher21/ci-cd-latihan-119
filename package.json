@@ -1,0 +1,13 @@
+{
+  "name": "ci-cd-latihan-119",
+  "version": "0.1.0",
+  "description": "Latihan pipeline CI/CD Lesson 119 Coder Academy — proyek Node.js kecil + GitHub Actions (ci.yml dari contoh pelajaran, job publish dihapus karena tanpa NPM_TOKEN)",
+  "main": "src/index.js",
+  "author": "Toni Suherman",
+  "license": "MIT",
+  "scripts": {
+    "lint": "node --check src/index.js && node --check test/index.test.js && node --check build.js",
+    "test": "node --test test/index.test.js",
+    "build": "node build.js"
+  }
+}
